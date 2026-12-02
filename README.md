@@ -5,7 +5,7 @@ Este repositorio contem a entrega oficial da Fase 4 do curso de Analise e Desenv
 ## Identificacao do Projeto
 - Instituicao: FIAP
 - Projeto: Fintech PoupAI (Controle Inteligente de Gastos Mensais)
-- Fase: 04 - View (Habemus Telas de Sistema)
+- Fase: 04
 - Funcionalidade Implementada: Tela de Registro Manual de Despesas (US01 / UC01)
 
 ## Tecnologias Empregadas
